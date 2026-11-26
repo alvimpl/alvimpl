@@ -27,7 +27,6 @@ Desenvolvedor de software. Faço sistemas de ponta a ponta — do programa no Wi
 | [**Radar XML**](https://github.com/alvimpl/radarxml-distribuicao) | Coleta as NF-e e NFS-e emitidas contra o CNPJ da empresa, guarda os XML no computador e organiza a consulta e a exportação para a contabilidade |
 | **Riscalis** | Avaliação de riscos psicossociais no trabalho (NR-1) |
 | **ePsico** | Sistema para consultórios de psicologia |
-| **MEI Amigo** | Gestão financeira simples para o MEI |
 | [**Blue Bees**](https://github.com/alvimpl/BlueBees) | App companheiro para os servidores oficiais de ARK: Survival Ascended |
 | [**Muvim**](https://alvimpl.github.io/muvim) | Catálogo de lançamentos de filmes e séries, só com fontes abertas |
 
@@ -57,7 +56,6 @@ Programista. Tworzę systemy od początku do końca — od programu na Windows, 
 | [**Radar XML**](https://github.com/alvimpl/radarxml-distribuicao) | Pobiera brazylijskie faktury elektroniczne (NF-e i NFS-e) wystawione na firmę, przechowuje pliki XML lokalnie i porządkuje je dla księgowości |
 | **Riscalis** | Ocena ryzyk psychospołecznych w pracy (brazylijska norma NR-1) |
 | **ePsico** | System dla gabinetów psychologicznych |
-| **MEI Amigo** | Proste finanse dla mikroprzedsiębiorców (MEI) |
 | [**Blue Bees**](https://github.com/alvimpl/BlueBees) | Aplikacja towarzysząca dla oficjalnych serwerów ARK: Survival Ascended |
 | [**Muvim**](https://alvimpl.github.io/muvim) | Katalog premier filmów i seriali, tylko z otwartych źródeł |
 
@@ -88,7 +86,6 @@ Software developer. I build systems end to end — from the Windows program to t
 | [**Radar XML**](https://github.com/alvimpl/radarxml-distribuicao) | Collects the Brazilian electronic invoices (NF-e and NFS-e) issued to a company, keeps the XML files locally and organizes them for the accountant |
 | **Riscalis** | Workplace psychosocial risk assessment (Brazilian standard NR-1) |
 | **ePsico** | System for psychology practices |
-| **MEI Amigo** | Simple finances for Brazilian micro-entrepreneurs (MEI) |
 | [**Blue Bees**](https://github.com/alvimpl/BlueBees) | Companion app for the official ARK: Survival Ascended servers |
 | [**Muvim**](https://alvimpl.github.io/muvim) | Catalog of movie and TV releases, built only from open sources |
 
